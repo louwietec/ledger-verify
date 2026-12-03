@@ -2,6 +2,11 @@
 
 [Deutsch](README.de.md)
 
+LEDGER is a flight recorder for AI. It records a company's AI use in a
+tamper-evident, hash-chained audit trail, for example as evidence for
+record-keeping under the EU AI Act. This repository is the part that anyone can
+check without trusting the vendor. Product page: https://louwietec.com/ledger/
+
 The open specification, test vectors and two independent verifiers for
 LEDGER evidence chains (LEDGER was formerly named "Rekorder"; the vendor is
 LOUWIETEC). With the files in this repository, anyone can check a LEDGER
