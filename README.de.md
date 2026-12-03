@@ -2,6 +2,12 @@
 
 [English](README.md)
 
+LEDGER ist ein Flugschreiber für KI. Er zeichnet die KI-Nutzung eines
+Unternehmens in einer manipulationssicheren, verketteten Beweiskette auf, zum
+Beispiel als Nachweis für die Protokollpflichten des EU AI Act. Dieses
+Repository ist der Teil, den jeder prüfen kann, ohne dem Hersteller zu
+vertrauen. Produktseite: https://louwietec.com/ledger/
+
 Dieses Repository enthält die offene Spezifikation, die Testvektoren und zwei
 unabhängige Verifier für LEDGER-Beweisketten (LEDGER hieß früher „Rekorder“;
 Hersteller ist LOUWIETEC). Mit den Dateien hier kann jeder ein
